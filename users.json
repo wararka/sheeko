@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ad969f6e-a9ad-4ae3-8a60-7393f3f408b3",
+    "username": "zaki",
+    "displayName": "zakisomali12",
+    "bio": "soo dhawoow\n",
+    "profilePicture": "/uploads/profile/1796855454444-e75dca0f7a3a2fc86ce52a11.jpg",
+    "passwordHash": "$2a$12$vi.IDuBVQuCx.rMon5fg0uW9gUxiZWEPRBG7Fk5QNxSfK28sLcqH.",
+    "createdAt": "2026-12-09T22:09:20.157Z"
+  },
+  {
+    "id": "26e019db-ac0d-48b6-a1e5-e4ce3a4dfafa",
+    "username": "Najma",
+    "displayName": "Najma",
+    "bio": "",
+    "profilePicture": "",
+    "passwordHash": "$2a$12$oYuVrnWzKHtRz.G5/DOIgOOMru5s3KNqFym5lnzOtdy6M63Gsef32",
+    "createdAt": "2026-12-09T22:10:31.734Z"
+  }
+]
