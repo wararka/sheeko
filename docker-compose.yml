@@ -1,0 +1,17 @@
+services:
+  coturn:
+    image: coturn/coturn:4.6.3
+    network_mode: host
+    restart: unless-stopped
+    command:
+      - -n
+      - --log-file=stdout
+      - --realm=${TURN_REALM:?Set TURN_REALM in .env}
+      - --use-auth-secret
+      - --static-auth-secret=${TURN_STATIC_SECRET:?Set TURN_STATIC_SECRET in .env}
+      - --listening-port=3478
+      - --min-port=49160
+      - --max-port=49200
+      - --fingerprint
+      - --no-cli
+      - --no-multicast-peers
